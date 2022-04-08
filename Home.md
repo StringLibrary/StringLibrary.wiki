@@ -8,6 +8,7 @@ Para empezar primero seria bueno explicar ¿cual es el objetivo? , ¿para que es
 
 Bueno bueno calma **Escrity** simplemente es un mostrador de código de lo que hace la librería StringLibrary o en su forma de inclusión en el lenguaje C #include "striggame.h" solo eso pero nada mas ¿Como funciona esto? , ¿Que debo escribir para que funcione? Bueno si ya vistes el archivo rename ya sabes a que se refiere esto y también ahi se muestra las instrucciones porque para Escrity se decide llamarle Instrucciones o simplemente comandos para que llame las funciones correspondientes. Se espera que Escrity mejore bastante y pase de ser lo que es a algo mejor.
 También hay un canal de Youtube: [Visitar ](https://youtube.com/channel/UCffdsJmeaETBIzm7XJnWSTA)
+Instrucciones:[Visitar ](https://github.com/StringLibrary/StringLibrary.wiki.git)
 
 ### ¿Que es StringLibrary?
 
